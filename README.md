@@ -5,7 +5,7 @@ Master's thesis in Mathematics, ETH Zurich, September 2025
 **Author:** Pablo Kenzelmann Martin
 **Supervisor:** Dr. Lukas Lewark
 
-**[Read the full thesis (PDF)](Kenzelmann_Master_Thesis.pdf)**
+**[Read the full thesis (PDF)](Bar-Natan_homology_and_ribbon_concordances.pdf)**
 
 ## Abstract
 
